@@ -4,6 +4,22 @@ Bài giữa kỳ môn Trí tuệ nhân tạo. Báo cáo: [NguyenLeMinhVu-TTNT.do
 
 - Lưới Voxel chuẩn **`30 × 30 × 6` (`300m × 300m × 18m`: `10m/ô ngang`, `3m/tầng`)**, đủ 4 mã ô `0..3` (kể cả vùng rủi ro dây điện hạ thế ở tầng `z=1`), bộ kịch bản chuẩn được xuất ra `scenarios_json/S1.json .. S6.json` khi chạy `run_experiments.py`.
 
+## Ảnh demo
+
+Giao diện `demo.py` – kịch bản S4 (rốn lũ, sân thượng trường học), A\* chế độ **So sánh Trước & Sau**: đường đỏ nét đứt là Trước cải tiến, đường xanh là Sau cải tiến.
+
+![S4 – A* so sánh Trước & Sau](results/demo_screenshots/BC_01_S4_Astar_so_sanh.png)
+
+| A\* Trước cải tiến đang duyệt S4 (2.189 ô mở rộng) | S5 – chở hàng nặng: Sau cải tiến bay thấp tầng 1 |
+|:---:|:---:|
+| ![S4 Trước cải tiến đang duyệt](results/demo_screenshots/BC_03_S4_Astar_truoc_dang_duyet.png) | ![S5 A* so sánh](results/demo_screenshots/BC_06_S5_Astar_so_sanh.png) |
+| **S2 – Greedy bị dụ vào hẻm cụt rồi vòng ra** | **S6 – không có đường, UAV giữ an toàn tại điểm xuất phát** |
+| ![S2 Greedy](results/demo_screenshots/BC_09_S2_Greedy_sau.png) | ![S6 vô nghiệm](results/demo_screenshots/BC_11_S6_Astar_so_sanh.png) |
+
+Kết quả `python run_experiments.py` trên 6 kịch bản chuẩn:
+
+<p align="center"><img src="results/demo_screenshots/BC_13_terminal_kich_ban_chuan.png" width="650" alt="Kết quả run_experiments.py"></p>
+
 ## Cài đặt & Chạy
 
 ```powershell
