@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# File khóa của Word/WPS
+~$*
+
+# Bản sao lưu, bản nháp và tài liệu nội bộ (không đưa lên GitHub)
+backup/
+BIA.docx
+Bao_cao_GK.docx
+Ke_hoach_*.md
+dac_ta_ban_do_uav_vung_lu_vn.md
+
+# Kịch bản JSON do run_experiments.py tự sinh lại
+scenarios_json/
+
+# Chỉ giữ các lần chạy dùng trong báo cáo
+results/*
+!results/20261207_100245/
+!results/20261214_141853/
+!results/demo_screenshots/

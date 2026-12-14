@@ -1,0 +1,25 @@
+﻿kich_ban,nhom_kich_ban,seed,thuat_toan,cai_tien,phien_ban,c_up,c_down,tim_thay,so_buoc_luoi,quang_duong_m,nang_luong,so_o_day_dien_z1,so_lan_re,so_trang_thai_mo_rong,thoi_gian_trung_vi_ms
+S1,S1,0,Greedy,0,Greedy Best-First (Trước cải tiến),1.2,0.8,1,27,263.0,39.2,8,4,28,1.9409
+S1,S1,0,Greedy,1,Greedy Best-First (Sau cải tiến),1.2,0.8,1,27,242.1,25.408,0,2,28,14.3376
+S1,S1,0,A*,0,A* (Trước cải tiến),1.2,0.8,1,27,263.0,39.2,8,4,132,3.2062
+S1,S1,0,A*,1,A* (Sau cải tiến),1.2,0.8,1,27,242.1,25.408,0,2,33,18.8319
+S2,S2,0,Greedy,0,Greedy Best-First (Trước cải tiến),1.2,0.8,1,50,486.0,50.4,0,9,444,11.2677
+S2,S2,0,Greedy,1,Greedy Best-First (Sau cải tiến),1.2,0.8,1,48,410.9,43.471,0,5,420,58.506
+S2,S2,0,A*,0,A* (Trước cải tiến),1.2,0.8,1,38,366.0,38.4,0,4,993,26.4367
+S2,S2,0,A*,1,A* (Sau cải tiến),1.2,0.8,1,38,309.4,33.319,0,2,798,38.5593
+S3,S3,0,Greedy,0,Greedy Best-First (Trước cải tiến),1.2,0.8,1,38,373.0,41.2,3,5,38,1.3942
+S3,S3,0,Greedy,1,Greedy Best-First (Sau cải tiến),1.2,0.8,1,54,367.7,39.953,0,2,146,20.8701
+S3,S3,0,A*,0,A* (Trước cải tiến),1.2,0.8,1,38,373.0,41.2,3,5,341,8.0894
+S3,S3,0,A*,1,A* (Sau cải tiến),1.2,0.8,1,38,341.9,35.388,0,1,104,13.6978
+S4,S4,0,Greedy,0,Greedy Best-First (Trước cải tiến),1.2,0.8,1,49,469.0,49.6,0,3,49,1.8477
+S4,S4,0,Greedy,1,Greedy Best-First (Sau cải tiến),1.2,0.8,1,49,325.9,36.171,0,1,49,6.6807
+S4,S4,0,A*,0,A* (Trước cải tiến),1.2,0.8,1,49,469.0,49.6,0,3,2189,35.7977
+S4,S4,0,A*,1,A* (Sau cải tiến),1.2,0.8,1,49,325.9,36.171,0,1,49,8.0661
+S5,S5,0,Greedy,0,Greedy Best-First (Trước cải tiến),4.0,0.8,1,30,258.0,38.4,0,3,53,0.7872
+S5,S5,0,Greedy,1,Greedy Best-First (Sau cải tiến),4.0,0.8,1,30,246.4,38.4,0,2,39,8.9091
+S5,S5,0,A*,0,A* (Trước cải tiến),4.0,0.8,1,30,258.0,38.4,0,3,217,4.2959
+S5,S5,0,A*,1,A* (Sau cải tiến),4.0,0.8,1,34,292.8,29.279,0,3,181,17.1524
+S6,S6,0,Greedy,0,Greedy Best-First (Trước cải tiến),1.2,0.8,0,,,,,,4556,68.9639
+S6,S6,0,Greedy,1,Greedy Best-First (Sau cải tiến),1.2,0.8,0,,,,,,4556,48.2045
+S6,S6,0,A*,0,A* (Trước cải tiến),1.2,0.8,0,,,,,,4556,67.9274
+S6,S6,0,A*,1,A* (Sau cải tiến),1.2,0.8,0,,,,,,4556,77.0773
