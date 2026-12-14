@@ -21,6 +21,7 @@ results/*
 !results/20261207_100245/
 !results/20261214_141853/
 !results/demo_screenshots/
+!results/demo_gifs/
 
 # Báo cáo (không đưa lên GitHub)
 *.docx

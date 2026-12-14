@@ -6,15 +6,17 @@ Bài giữa kỳ môn Trí tuệ nhân tạo. Số liệu trong báo cáo lấy 
 
 ## Ảnh demo
 
-Giao diện `demo.py` – kịch bản S4 (rốn lũ, sân thượng trường học), A\* chế độ **So sánh Trước & Sau**: đường đỏ nét đứt là Trước cải tiến, đường xanh là Sau cải tiến.
+UAV bay trong khung 3D của `demo.py`. Ở chế độ **So sánh Trước & Sau**, hai UAV cùng xuất phát từ S: đường **đỏ nét đứt** là Trước cải tiến, đường **xanh** là Sau cải tiến.
 
-![S4 – A* so sánh Trước & Sau](results/demo_screenshots/BC_01_S4_Astar_so_sanh.png)
+<p align="center"><img src="results/demo_gifs/S4_Astar_truoc_sau.gif" width="640" alt="S4 – A* so sánh Trước & Sau"></p>
 
-| A\* Trước cải tiến đang duyệt S4 (2.189 ô mở rộng) | S5 – chở hàng nặng: Sau cải tiến bay thấp tầng 1 |
+| S4 – A\* Sau cải tiến: duyệt ô rồi bay | S5 – chở hàng nặng: Sau cải tiến bay thấp tầng 1 |
 |:---:|:---:|
-| ![S4 Trước cải tiến đang duyệt](results/demo_screenshots/BC_03_S4_Astar_truoc_dang_duyet.png) | ![S5 A* so sánh](results/demo_screenshots/BC_06_S5_Astar_so_sanh.png) |
-| **S2 – Greedy bị dụ vào hẻm cụt rồi vòng ra** | **S6 – không có đường, UAV giữ an toàn tại điểm xuất phát** |
-| ![S2 Greedy](results/demo_screenshots/BC_09_S2_Greedy_sau.png) | ![S6 vô nghiệm](results/demo_screenshots/BC_11_S6_Astar_so_sanh.png) |
+| <img src="results/demo_gifs/S4_Astar_sau_duyet_va_bay.gif" width="400" alt="S4 A* duyệt và bay"> | <img src="results/demo_gifs/S5_Astar_truoc_sau.gif" width="400" alt="S5 A* so sánh"> |
+| **S2 – Greedy Trước & Sau ở phố nhà ống có hẻm cụt** | **S6 – không có đường, UAV giữ an toàn tại S** |
+| <img src="results/demo_gifs/S2_Greedy_truoc_sau.gif" width="400" alt="S2 Greedy so sánh"> | <img src="results/demo_screenshots/BC_11_S6_Astar_so_sanh.png" width="400" alt="S6 vô nghiệm"> |
+
+Tạo lại các ảnh GIF: `python tools/make_demo_gifs.py`.
 
 Kết quả `python run_experiments.py` trên 6 kịch bản chuẩn:
 
