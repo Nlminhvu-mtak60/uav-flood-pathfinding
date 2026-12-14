@@ -1,6 +1,6 @@
 # Tìm đường bay cho UAV tiếp tế vùng lũ trong không gian 3D (Greedy Best-First Search và A\*)
 
-Bài giữa kỳ môn Trí tuệ nhân tạo. Báo cáo: [NguyenLeMinhVu-TTNT.docx](NguyenLeMinhVu-TTNT.docx). Số liệu trong báo cáo lấy từ `results/20261207_100245`; ảnh chụp demo và terminal trong `results/demo_screenshots`.
+Bài giữa kỳ môn Trí tuệ nhân tạo. Số liệu trong báo cáo lấy từ `results/20261207_100245`; ảnh chụp demo và terminal trong `results/demo_screenshots`.
 
 - Lưới Voxel chuẩn **`30 × 30 × 6` (`300m × 300m × 18m`: `10m/ô ngang`, `3m/tầng`)**, đủ 4 mã ô `0..3` (kể cả vùng rủi ro dây điện hạ thế ở tầng `z=1`), bộ kịch bản chuẩn được xuất ra `scenarios_json/S1.json .. S6.json` khi chạy `run_experiments.py`.
 
